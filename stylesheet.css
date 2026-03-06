@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+canvas {
+    border: 2px solid #333;
+    background-color: black;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    max-width: 90vw;
+}
+
+#stats {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: white;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #666;
+}
